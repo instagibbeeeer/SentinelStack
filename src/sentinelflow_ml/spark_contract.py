@@ -1,8 +1,4 @@
-"""Canonical Spark window contract, exported unchanged to SentinelFlow's Spark job.
 
-This module depends only on PySpark and the standard library. Keep the exported
-copy byte-identical; integration tests check both the source and computed rows.
-"""
 
 from pyspark.sql import DataFrame
 from pyspark.sql import functions as F
